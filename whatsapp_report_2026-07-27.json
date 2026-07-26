@@ -1,0 +1,26 @@
+[
+    {
+        "Name": "AAA",
+        "Phone": "919840984464",
+        "Status": "Success",
+        "Message": "Hi AAA, Greetings from Playwright Bot! Hope you are doing well.",
+        "Screenshot": "screenshots/AAA.png",
+        "Last 3 Messages": [
+            "Hi AAA, Greetings from Playwright Bot!",
+            "Hi AAA, Greetings from Playwright Bot!",
+            "Hi AAA, Greetings from Playwright Bot! Hope you are doing well."
+        ]
+    },
+    {
+        "Name": "ICE Hubby",
+        "Phone": "919840844222",
+        "Status": "Success",
+        "Message": "Hi ICE Hubby, Greetings from Automation Bot! Have a great day!",
+        "Screenshot": "screenshots/ICE Hubby.png",
+        "Last 3 Messages": [
+            "Hi ICE Hubby, Greetings from Automation Bot!",
+            "Hi ICE Hubby, Greetings from Automation Bot!",
+            "Hi ICE Hubby, Greetings from Automation Bot! Have a great day!"
+        ]
+    }
+]
